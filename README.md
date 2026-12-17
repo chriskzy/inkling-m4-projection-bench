@@ -38,3 +38,21 @@ The exact-value floor was about 63.4%/63.5% across prefill fixtures, despite at
 most 0.35% relative L2 difference from the corresponding stock quantized output.
 Treat the packed low-bit paths as not bit-exact. These results do not apply to a
 full GGUF quant, model accuracy or a whole-model run.
+
+### Accuracy-first packing subset
+
+`python parity_pairs.py /path/to/model-00001-of-00001.safetensors` tests packing
+only the two equally wide query and gate projections. It leaves relative, sink,
+key and value separate. For 128-token batches the optimized block matched all
+stock BF16 output words in all eight 4/8-bit runs in these fixtures, while
+reducing median block time by 7–8% (4-bit) and 10–12% (8-bit). At 256 tokens it
+also matched, but gains were smaller. It failed bit-exactness on 16/32/64 tokens.
+Do not use this as an unconditional fast path or a full-model accuracy claim.
+
+A separate diagnostic confirmed that packed quantized weights, scales, and
+biases preserve every input bit. Slicing the packed weights to their original
+matrix widths recovered the original projections exactly. [MLX's Metal
+quantized implementation](https://github.com/ml-explore/mlx/blob/v0.31.2/mlx/backend/metal/quantized.cpp#L790-L840)
+uses the matrix dimensions to choose split-K partitioning and intermediate
+reduction, which explains why the same weight bytes need not yield identical
+floating-point results at a different output shape.

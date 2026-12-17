@@ -1,0 +1,530 @@
+{
+  "4:1": {
+    "attn_sink_proj.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    },
+    "gate_attn.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    },
+    "wk_dv.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    },
+    "wq_du.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    },
+    "wr_du.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    },
+    "wv_dv.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    }
+  },
+  "4:128": {
+    "attn_sink_proj.weight": {
+      "exact": 0.5358072916666666,
+      "max_abs": 0.015625,
+      "paired": 0.002709761760819061,
+      "within1": 0.857421875,
+      "within2": 0.916015625
+    },
+    "gate_attn.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    },
+    "wk_dv.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    },
+    "wq_du.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    },
+    "wr_du.weight": {
+      "exact": 0.3901570638020833,
+      "max_abs": 0.03125,
+      "paired": 0.004552781837577435,
+      "within1": 0.7736409505208334,
+      "within2": 0.8735148111979166
+    },
+    "wv_dv.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    }
+  },
+  "4:16": {
+    "attn_sink_proj.weight": {
+      "exact": 0.5338541666666666,
+      "max_abs": 0.015625,
+      "paired": 0.003364487446045374,
+      "within1": 0.8463541666666666,
+      "within2": 0.9036458333333334
+    },
+    "gate_attn.weight": {
+      "exact": 0.52703857421875,
+      "max_abs": 0.03125,
+      "paired": 0.0038270913708474265,
+      "within1": 0.8362223307291666,
+      "within2": 0.9210408528645834
+    },
+    "wk_dv.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    },
+    "wq_du.weight": {
+      "exact": 0.5266927083333334,
+      "max_abs": 0.03125,
+      "paired": 0.0038194891698659474,
+      "within1": 0.83563232421875,
+      "within2": 0.9210001627604166
+    },
+    "wr_du.weight": {
+      "exact": 0.4873046875,
+      "max_abs": 0.015625,
+      "paired": 0.0033644574089575674,
+      "within1": 0.8336588541666666,
+      "within2": 0.9036458333333334
+    },
+    "wv_dv.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    }
+  },
+  "4:256": {
+    "attn_sink_proj.weight": {
+      "exact": 0.5372721354166666,
+      "max_abs": 0.015625,
+      "paired": 0.002808806233604074,
+      "within1": 0.8473307291666666,
+      "within2": 0.91357421875
+    },
+    "gate_attn.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    },
+    "wk_dv.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    },
+    "wq_du.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    },
+    "wr_du.weight": {
+      "exact": 0.4996439615885417,
+      "max_abs": 0.03125,
+      "paired": 0.0035556884914865147,
+      "within1": 0.8559672037760416,
+      "within2": 0.919464111328125
+    },
+    "wv_dv.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    }
+  },
+  "4:32": {
+    "attn_sink_proj.weight": {
+      "exact": 0.48828125,
+      "max_abs": 0.015625,
+      "paired": 0.003230269571522703,
+      "within1": 0.8138020833333334,
+      "within2": 0.8932291666666666
+    },
+    "gate_attn.weight": {
+      "exact": 0.5228678385416666,
+      "max_abs": 0.03125,
+      "paired": 0.0038206237473654243,
+      "within1": 0.8339131673177084,
+      "within2": 0.9181416829427084
+    },
+    "wk_dv.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    },
+    "wq_du.weight": {
+      "exact": 0.5240275065104166,
+      "max_abs": 0.03125,
+      "paired": 0.00384961563354559,
+      "within1": 0.8339742024739584,
+      "within2": 0.9187113444010416
+    },
+    "wr_du.weight": {
+      "exact": 0.4833170572916667,
+      "max_abs": 0.03125,
+      "paired": 0.003473705866189626,
+      "within1": 0.8314615885416666,
+      "within2": 0.9024251302083334
+    },
+    "wv_dv.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    }
+  },
+  "4:64": {
+    "attn_sink_proj.weight": {
+      "exact": 0.5455729166666666,
+      "max_abs": 0.015625,
+      "paired": 0.0027023247595510127,
+      "within1": 0.83984375,
+      "within2": 0.908203125
+    },
+    "gate_attn.weight": {
+      "exact": 0.6262919108072916,
+      "max_abs": 0.015625,
+      "paired": 0.0028548947409723384,
+      "within1": 0.9252065022786459,
+      "within2": 0.9551137288411459
+    },
+    "wk_dv.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    },
+    "wq_du.weight": {
+      "exact": 0.6253916422526041,
+      "max_abs": 0.03125,
+      "paired": 0.00286252236237777,
+      "within1": 0.92437744140625,
+      "within2": 0.9556783040364584
+    },
+    "wr_du.weight": {
+      "exact": 0.3522135416666667,
+      "max_abs": 0.03125,
+      "paired": 0.004889365241490193,
+      "within1": 0.7365315755208334,
+      "within2": 0.8492838541666666
+    },
+    "wv_dv.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    }
+  },
+  "8:1": {
+    "attn_sink_proj.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    },
+    "gate_attn.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    },
+    "wk_dv.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    },
+    "wq_du.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    },
+    "wr_du.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    },
+    "wv_dv.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    }
+  },
+  "8:128": {
+    "attn_sink_proj.weight": {
+      "exact": 0.5592447916666666,
+      "max_abs": 0.015625,
+      "paired": 0.002798023398423866,
+      "within1": 0.8567708333333334,
+      "within2": 0.9189453125
+    },
+    "gate_attn.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    },
+    "wk_dv.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    },
+    "wq_du.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    },
+    "wr_du.weight": {
+      "exact": 0.38916015625,
+      "max_abs": 0.046875,
+      "paired": 0.004587540120252791,
+      "within1": 0.7765706380208334,
+      "within2": 0.8752644856770834
+    },
+    "wv_dv.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    }
+  },
+  "8:16": {
+    "attn_sink_proj.weight": {
+      "exact": 0.5546875,
+      "max_abs": 0.015625,
+      "paired": 0.003233699475864413,
+      "within1": 0.8958333333333334,
+      "within2": 0.9348958333333334
+    },
+    "gate_attn.weight": {
+      "exact": 0.5193888346354166,
+      "max_abs": 0.03125,
+      "paired": 0.0038911933907371066,
+      "within1": 0.8292643229166666,
+      "within2": 0.9171956380208334
+    },
+    "wk_dv.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    },
+    "wq_du.weight": {
+      "exact": 0.52777099609375,
+      "max_abs": 0.03125,
+      "paired": 0.0038044962575291942,
+      "within1": 0.837890625,
+      "within2": 0.9195760091145834
+    },
+    "wr_du.weight": {
+      "exact": 0.4723307291666667,
+      "max_abs": 0.015625,
+      "paired": 0.003476915325042043,
+      "within1": 0.8232421875,
+      "within2": 0.8987630208333334
+    },
+    "wv_dv.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    }
+  },
+  "8:256": {
+    "attn_sink_proj.weight": {
+      "exact": 0.5665690104166666,
+      "max_abs": 0.015625,
+      "paired": 0.0026768041645180243,
+      "within1": 0.8603515625,
+      "within2": 0.916015625
+    },
+    "gate_attn.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    },
+    "wk_dv.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    },
+    "wq_du.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    },
+    "wr_du.weight": {
+      "exact": 0.5020650227864584,
+      "max_abs": 0.03125,
+      "paired": 0.003536037977643685,
+      "within1": 0.858245849609375,
+      "within2": 0.919097900390625
+    },
+    "wv_dv.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    }
+  },
+  "8:32": {
+    "attn_sink_proj.weight": {
+      "exact": 0.4361979166666667,
+      "max_abs": 0.015625,
+      "paired": 0.0036421271842681274,
+      "within1": 0.8059895833333334,
+      "within2": 0.890625
+    },
+    "gate_attn.weight": {
+      "exact": 0.5232035319010416,
+      "max_abs": 0.03125,
+      "paired": 0.003843772749034217,
+      "within1": 0.8355611165364584,
+      "within2": 0.9193827311197916
+    },
+    "wk_dv.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    },
+    "wq_du.weight": {
+      "exact": 0.527862548828125,
+      "max_abs": 0.03125,
+      "paired": 0.00380629884160265,
+      "within1": 0.835601806640625,
+      "within2": 0.9187418619791666
+    },
+    "wr_du.weight": {
+      "exact": 0.4774576822916667,
+      "max_abs": 0.015625,
+      "paired": 0.003456367574925617,
+      "within1": 0.825439453125,
+      "within2": 0.900634765625
+    },
+    "wv_dv.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    }
+  },
+  "8:64": {
+    "attn_sink_proj.weight": {
+      "exact": 0.5377604166666666,
+      "max_abs": 0.015625,
+      "paired": 0.0029338910581479015,
+      "within1": 0.8502604166666666,
+      "within2": 0.9166666666666666
+    },
+    "gate_attn.weight": {
+      "exact": 0.6226348876953125,
+      "max_abs": 0.03125,
+      "paired": 0.002876231042818404,
+      "within1": 0.9220428466796875,
+      "within2": 0.9537404378255209
+    },
+    "wk_dv.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    },
+    "wq_du.weight": {
+      "exact": 0.6258443196614584,
+      "max_abs": 0.03125,
+      "paired": 0.002856910605814604,
+      "within1": 0.9249114990234375,
+      "within2": 0.9555918375651041
+    },
+    "wr_du.weight": {
+      "exact": 0.3576253255208333,
+      "max_abs": 0.03125,
+      "paired": 0.004834158015688464,
+      "within1": 0.7351888020833334,
+      "within2": 0.8476155598958334
+    },
+    "wv_dv.weight": {
+      "exact": 1.0,
+      "max_abs": 0.0,
+      "paired": 0.0,
+      "within1": 1.0,
+      "within2": 1.0
+    }
+  }
+}

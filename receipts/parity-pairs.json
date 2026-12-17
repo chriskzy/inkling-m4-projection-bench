@@ -1,0 +1,562 @@
+{
+  "4:502:128:normal": {
+    "exact": true,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 0.60425,
+        "p90_ms": 0.716
+      },
+      "stock": {
+        "median_ms": 0.659,
+        "p90_ms": 0.719
+      }
+    },
+    "less": 8.308042488619128
+  },
+  "4:502:128:wide": {
+    "exact": true,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 0.599875,
+        "p90_ms": 0.636625
+      },
+      "stock": {
+        "median_ms": 0.648416,
+        "p90_ms": 0.6925
+      }
+    },
+    "less": 7.486089177318256
+  },
+  "4:502:16:normal": {
+    "exact": false,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 0.431458,
+        "p90_ms": 0.444792
+      },
+      "stock": {
+        "median_ms": 0.432625,
+        "p90_ms": 0.449375
+      }
+    },
+    "less": 0.2697486275642813
+  },
+  "4:502:16:wide": {
+    "exact": false,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 0.438458,
+        "p90_ms": 0.494458
+      },
+      "stock": {
+        "median_ms": 0.455375,
+        "p90_ms": 0.517542
+      }
+    },
+    "less": 3.7149601976392943
+  },
+  "4:502:256:normal": {
+    "exact": true,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 1.007542,
+        "p90_ms": 1.087084
+      },
+      "stock": {
+        "median_ms": 1.043667,
+        "p90_ms": 1.139959
+      }
+    },
+    "less": 3.461353094425712
+  },
+  "4:502:256:wide": {
+    "exact": true,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 0.989167,
+        "p90_ms": 1.01975
+      },
+      "stock": {
+        "median_ms": 1.022542,
+        "p90_ms": 1.0785
+      }
+    },
+    "less": 3.2639246114096077
+  },
+  "4:502:32:normal": {
+    "exact": false,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 0.360042,
+        "p90_ms": 0.383584
+      },
+      "stock": {
+        "median_ms": 0.38175,
+        "p90_ms": 0.425792
+      }
+    },
+    "less": 5.686444007858549
+  },
+  "4:502:32:wide": {
+    "exact": false,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 0.310708,
+        "p90_ms": 0.316958
+      },
+      "stock": {
+        "median_ms": 0.31675,
+        "p90_ms": 0.322208
+      }
+    },
+    "less": 1.9074980268350417
+  },
+  "4:502:64:normal": {
+    "exact": false,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 0.405208,
+        "p90_ms": 0.42925
+      },
+      "stock": {
+        "median_ms": 0.437667,
+        "p90_ms": 0.471542
+      }
+    },
+    "less": 7.416369065979378
+  },
+  "4:502:64:wide": {
+    "exact": false,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 0.401458,
+        "p90_ms": 0.410834
+      },
+      "stock": {
+        "median_ms": 0.426833,
+        "p90_ms": 0.487583
+      }
+    },
+    "less": 5.944948024168706
+  },
+  "4:781:128:normal": {
+    "exact": true,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 0.567833,
+        "p90_ms": 0.612041
+      },
+      "stock": {
+        "median_ms": 0.610833,
+        "p90_ms": 0.649
+      }
+    },
+    "less": 7.039567279436431
+  },
+  "4:781:128:wide": {
+    "exact": true,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 0.56325,
+        "p90_ms": 0.600833
+      },
+      "stock": {
+        "median_ms": 0.611667,
+        "p90_ms": 0.640208
+      }
+    },
+    "less": 7.915581517394255
+  },
+  "4:781:16:normal": {
+    "exact": false,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 0.277291,
+        "p90_ms": 0.298916
+      },
+      "stock": {
+        "median_ms": 0.277041,
+        "p90_ms": 0.300291
+      }
+    },
+    "less": -0.09023935085421542
+  },
+  "4:781:16:wide": {
+    "exact": false,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 0.273167,
+        "p90_ms": 0.335834
+      },
+      "stock": {
+        "median_ms": 0.279334,
+        "p90_ms": 0.294125
+      }
+    },
+    "less": 2.2077512941496624
+  },
+  "4:781:256:normal": {
+    "exact": true,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 0.984709,
+        "p90_ms": 1.179583
+      },
+      "stock": {
+        "median_ms": 1.00925,
+        "p90_ms": 1.070917
+      }
+    },
+    "less": 2.431607629427801
+  },
+  "4:781:256:wide": {
+    "exact": true,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 1.002708,
+        "p90_ms": 1.24275
+      },
+      "stock": {
+        "median_ms": 1.021166,
+        "p90_ms": 1.056209
+      }
+    },
+    "less": 1.807541575023075
+  },
+  "4:781:32:normal": {
+    "exact": false,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 0.274042,
+        "p90_ms": 0.282709
+      },
+      "stock": {
+        "median_ms": 0.280708,
+        "p90_ms": 0.289125
+      }
+    },
+    "less": 2.374709662710006
+  },
+  "4:781:32:wide": {
+    "exact": false,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 0.273667,
+        "p90_ms": 0.287542
+      },
+      "stock": {
+        "median_ms": 0.279041,
+        "p90_ms": 0.296375
+      }
+    },
+    "less": 1.925881859655032
+  },
+  "4:781:64:normal": {
+    "exact": false,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 0.370166,
+        "p90_ms": 0.389375
+      },
+      "stock": {
+        "median_ms": 0.397,
+        "p90_ms": 0.41675
+      }
+    },
+    "less": 6.759193954659959
+  },
+  "4:781:64:wide": {
+    "exact": false,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 0.363708,
+        "p90_ms": 0.381042
+      },
+      "stock": {
+        "median_ms": 0.389625,
+        "p90_ms": 0.407166
+      }
+    },
+    "less": 6.6517805582290706
+  },
+  "8:502:128:normal": {
+    "exact": true,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 0.615916,
+        "p90_ms": 0.745208
+      },
+      "stock": {
+        "median_ms": 0.697584,
+        "p90_ms": 0.792916
+      }
+    },
+    "less": 11.707263928071743
+  },
+  "8:502:128:wide": {
+    "exact": true,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 0.608791,
+        "p90_ms": 0.697208
+      },
+      "stock": {
+        "median_ms": 0.680917,
+        "p90_ms": 0.736291
+      }
+    },
+    "less": 10.592480434472929
+  },
+  "8:502:16:normal": {
+    "exact": false,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 0.310333,
+        "p90_ms": 0.323334
+      },
+      "stock": {
+        "median_ms": 0.315791,
+        "p90_ms": 0.326875
+      }
+    },
+    "less": 1.728358312934808
+  },
+  "8:502:16:wide": {
+    "exact": false,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 0.305875,
+        "p90_ms": 0.330917
+      },
+      "stock": {
+        "median_ms": 0.317417,
+        "p90_ms": 0.342875
+      }
+    },
+    "less": 3.6362261630599524
+  },
+  "8:502:256:normal": {
+    "exact": true,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 1.016083,
+        "p90_ms": 1.230833
+      },
+      "stock": {
+        "median_ms": 1.043667,
+        "p90_ms": 1.094834
+      }
+    },
+    "less": 2.6429886161007166
+  },
+  "8:502:256:wide": {
+    "exact": true,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 1.018041,
+        "p90_ms": 1.08425
+      },
+      "stock": {
+        "median_ms": 1.043667,
+        "p90_ms": 1.146834
+      }
+    },
+    "less": 2.455380882982783
+  },
+  "8:502:32:normal": {
+    "exact": false,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 0.315834,
+        "p90_ms": 0.333916
+      },
+      "stock": {
+        "median_ms": 0.328417,
+        "p90_ms": 0.345042
+      }
+    },
+    "less": 3.831409458097479
+  },
+  "8:502:32:wide": {
+    "exact": false,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 0.318375,
+        "p90_ms": 0.366541
+      },
+      "stock": {
+        "median_ms": 0.327667,
+        "p90_ms": 0.361916
+      }
+    },
+    "less": 2.835805863880092
+  },
+  "8:502:64:normal": {
+    "exact": false,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 0.404541,
+        "p90_ms": 0.434458
+      },
+      "stock": {
+        "median_ms": 0.434042,
+        "p90_ms": 0.452875
+      }
+    },
+    "less": 6.796807682205874
+  },
+  "8:502:64:wide": {
+    "exact": false,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 0.399792,
+        "p90_ms": 0.434708
+      },
+      "stock": {
+        "median_ms": 0.437542,
+        "p90_ms": 0.466959
+      }
+    },
+    "less": 8.627743165227564
+  },
+  "8:781:128:normal": {
+    "exact": true,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 0.61,
+        "p90_ms": 0.674083
+      },
+      "stock": {
+        "median_ms": 0.68125,
+        "p90_ms": 0.743084
+      }
+    },
+    "less": 10.458715596330281
+  },
+  "8:781:128:wide": {
+    "exact": true,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 0.599667,
+        "p90_ms": 0.642625
+      },
+      "stock": {
+        "median_ms": 0.663625,
+        "p90_ms": 0.700417
+      }
+    },
+    "less": 9.637671877943122
+  },
+  "8:781:16:normal": {
+    "exact": false,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 0.308875,
+        "p90_ms": 0.319458
+      },
+      "stock": {
+        "median_ms": 0.312542,
+        "p90_ms": 0.346458
+      }
+    },
+    "less": 1.1732823108574153
+  },
+  "8:781:16:wide": {
+    "exact": false,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 0.301833,
+        "p90_ms": 0.316791
+      },
+      "stock": {
+        "median_ms": 0.308083,
+        "p90_ms": 0.328625
+      }
+    },
+    "less": 2.0286740910728573
+  },
+  "8:781:256:normal": {
+    "exact": true,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 0.999083,
+        "p90_ms": 1.041167
+      },
+      "stock": {
+        "median_ms": 1.020625,
+        "p90_ms": 1.129042
+      }
+    },
+    "less": 2.1106674831598116
+  },
+  "8:781:256:wide": {
+    "exact": true,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 0.986667,
+        "p90_ms": 1.167333
+      },
+      "stock": {
+        "median_ms": 1.014666,
+        "p90_ms": 1.041334
+      }
+    },
+    "less": 2.7594301967347024
+  },
+  "8:781:32:normal": {
+    "exact": false,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 0.311208,
+        "p90_ms": 0.320208
+      },
+      "stock": {
+        "median_ms": 0.325042,
+        "p90_ms": 0.338167
+      }
+    },
+    "less": 4.2560653700137285
+  },
+  "8:781:32:wide": {
+    "exact": false,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 0.308209,
+        "p90_ms": 0.360709
+      },
+      "stock": {
+        "median_ms": 0.324375,
+        "p90_ms": 0.402291
+      }
+    },
+    "less": 4.98373795761079
+  },
+  "8:781:64:normal": {
+    "exact": false,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 0.40025,
+        "p90_ms": 0.417583
+      },
+      "stock": {
+        "median_ms": 0.434625,
+        "p90_ms": 0.455916
+      }
+    },
+    "less": 7.909117054932413
+  },
+  "8:781:64:wide": {
+    "exact": false,
+    "latency": {
+      "packed_pair": {
+        "median_ms": 0.404708,
+        "p90_ms": 0.430459
+      },
+      "stock": {
+        "median_ms": 0.435708,
+        "p90_ms": 0.446875
+      }
+    },
+    "less": 7.114856738916886
+  }
+}

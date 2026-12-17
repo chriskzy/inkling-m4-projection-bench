@@ -1,0 +1,8 @@
+{
+  "model.llm.layers.17.attn.attn_sink_proj.weight": "f3fc1077e07725528f90fc8a0d6160f30689ce2fa630d0564c110fe155986b49",
+  "model.llm.layers.17.attn.gate_attn.weight": "c2fe65357238251e1638984d4cffa4e12c68bf84ad2716552e6b422cba46b349",
+  "model.llm.layers.17.attn.wk_dv.weight": "14f79213d0378a8f85076c10a4c2ac27f1dc7414f5b6db3106187b031d6383fe",
+  "model.llm.layers.17.attn.wq_du.weight": "4f28880bd0d8895f5e561abebad564d57c6505f12d33a127e0165c408ad10150",
+  "model.llm.layers.17.attn.wr_du.weight": "9cd90953263c717dc4bd4ec7e8010a1fb824639809290ac82c9b88168f5e8104",
+  "model.llm.layers.17.attn.wv_dv.weight": "48680cab6423ef4e6ec5fdb4be07bf8097e70cb54097fae5ef79a5fc6134a9f3"
+}

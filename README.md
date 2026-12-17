@@ -23,3 +23,18 @@ SEED=779 python split.py
 ```
 
 This is independent work, not a reproduction of Pathway’s AltSign or ARMOR kernels. [TensorFold’s projection dispatch](https://github.com/ashhart/TensorFold/blob/v1.4.4/zig/src/families/inkling2/metal/forward_attention_dense.zig) shows why merging key and value with the other projections would be wrong in that runtime. Any port needs comparison with TensorFold’s actual native dispatch.
+
+## Affine 4-bit and 8-bit projections
+
+`python quant.py /path/to/model-00001-of-00001.safetensors` uses the same six
+verified weight regions, deterministically quantized with MLX affine groups of
+64. The packed variant concatenates already-quantized rows, scales and biases;
+it does not requantize them. Compared with six separate quantized projections
+at the same precision, measured prefill latency fell **5–15% at 4-bit** and
+**5–13% at 8-bit** (rounded panel ranges). The 128-token batch was included here
+but was not measured in the BF16 panel.
+
+The exact-value floor was about 63.4%/63.5% across prefill fixtures, despite at
+most 0.35% relative L2 difference from the corresponding stock quantized output.
+Treat the packed low-bit paths as not bit-exact. These results do not apply to a
+full GGUF quant, model accuracy or a whole-model run.

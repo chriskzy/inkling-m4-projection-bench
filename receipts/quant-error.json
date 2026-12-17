@@ -1,0 +1,442 @@
+{
+  "4:717": {
+    "128:normal": {
+      "exact_fraction": 0.9715434229651163,
+      "paired_relative_l2": 0.000954482485356848,
+      "relative_to_bf16": {
+        "packed": 0.09556550059176587,
+        "stock": 0.0955696451819191
+      },
+      "timing": {}
+    },
+    "128:wide": {
+      "exact_fraction": 0.9725336119186047,
+      "paired_relative_l2": 0.0008805639333987721,
+      "relative_to_bf16": {
+        "packed": 0.09577263232335019,
+        "stock": 0.09577513947885481
+      },
+      "timing": {}
+    },
+    "16:normal": {
+      "exact_fraction": 0.634171511627907,
+      "paired_relative_l2": 0.0033259464356070584,
+      "relative_to_bf16": {
+        "packed": 0.0968801930743231,
+        "stock": 0.09690074013906932
+      },
+      "timing": {}
+    },
+    "16:wide": {
+      "exact_fraction": 0.641235465116279,
+      "paired_relative_l2": 0.003423978870127474,
+      "relative_to_bf16": {
+        "packed": 0.09523086372660743,
+        "stock": 0.09525072303436402
+      },
+      "timing": {}
+    },
+    "1:normal": {
+      "exact_fraction": 1.0,
+      "paired_relative_l2": 0.0,
+      "relative_to_bf16": {
+        "packed": 0.09239037588738669,
+        "stock": 0.09239037588738669
+      },
+      "timing": {}
+    },
+    "1:wide": {
+      "exact_fraction": 1.0,
+      "paired_relative_l2": 0.0,
+      "relative_to_bf16": {
+        "packed": 0.09309467580841206,
+        "stock": 0.09309467580841206
+      },
+      "timing": {}
+    },
+    "256:normal": {
+      "exact_fraction": 0.9762986010174418,
+      "paired_relative_l2": 0.0007582271538456904,
+      "relative_to_bf16": {
+        "packed": 0.09566791633464646,
+        "stock": 0.09566960688710292
+      },
+      "timing": {}
+    },
+    "256:wide": {
+      "exact_fraction": 0.9765370639534884,
+      "paired_relative_l2": 0.0007262978517591236,
+      "relative_to_bf16": {
+        "packed": 0.09614719961721449,
+        "stock": 0.09614874375825486
+      },
+      "timing": {}
+    },
+    "32:normal": {
+      "exact_fraction": 0.6363299418604651,
+      "paired_relative_l2": 0.003310685871350377,
+      "relative_to_bf16": {
+        "packed": 0.09668624227379226,
+        "stock": 0.0967002577241713
+      },
+      "timing": {}
+    },
+    "32:wide": {
+      "exact_fraction": 0.6408575581395349,
+      "paired_relative_l2": 0.0033418012569549666,
+      "relative_to_bf16": {
+        "packed": 0.09519301919936574,
+        "stock": 0.0952064495672192
+      },
+      "timing": {}
+    },
+    "64:normal": {
+      "exact_fraction": 0.701437136627907,
+      "paired_relative_l2": 0.0026255247051707132,
+      "relative_to_bf16": {
+        "packed": 0.09581890335920061,
+        "stock": 0.09583232775785015
+      },
+      "timing": {}
+    },
+    "64:wide": {
+      "exact_fraction": 0.7078815406976744,
+      "paired_relative_l2": 0.0026003188554425435,
+      "relative_to_bf16": {
+        "packed": 0.0961463439301222,
+        "stock": 0.09616478951979228
+      },
+      "timing": {}
+    }
+  },
+  "4:921": {
+    "128:normal": {
+      "exact_fraction": 0.9715942950581395,
+      "paired_relative_l2": 0.000964675279279131,
+      "relative_to_bf16": {
+        "packed": 0.09546984622703225,
+        "stock": 0.09547424869332743
+      },
+      "timing": {}
+    },
+    "128:wide": {
+      "exact_fraction": 0.9724373183139535,
+      "paired_relative_l2": 0.0008901709275655497,
+      "relative_to_bf16": {
+        "packed": 0.09577895102272681,
+        "stock": 0.0957826792831103
+      },
+      "timing": {}
+    },
+    "16:normal": {
+      "exact_fraction": 0.6366787790697674,
+      "paired_relative_l2": 0.0032954372043777235,
+      "relative_to_bf16": {
+        "packed": 0.09597787184426286,
+        "stock": 0.0959913605574933
+      },
+      "timing": {}
+    },
+    "16:wide": {
+      "exact_fraction": 0.6431976744186046,
+      "paired_relative_l2": 0.0031881130203599145,
+      "relative_to_bf16": {
+        "packed": 0.09697855969094975,
+        "stock": 0.09699018711662026
+      },
+      "timing": {}
+    },
+    "1:normal": {
+      "exact_fraction": 1.0,
+      "paired_relative_l2": 0.0,
+      "relative_to_bf16": {
+        "packed": 0.10096382165450955,
+        "stock": 0.10096382165450955
+      },
+      "timing": {}
+    },
+    "1:wide": {
+      "exact_fraction": 1.0,
+      "paired_relative_l2": 0.0,
+      "relative_to_bf16": {
+        "packed": 0.0979216647222827,
+        "stock": 0.0979216647222827
+      },
+      "timing": {}
+    },
+    "256:normal": {
+      "exact_fraction": 0.9764884629360465,
+      "paired_relative_l2": 0.0007535252490983962,
+      "relative_to_bf16": {
+        "packed": 0.0953697664694826,
+        "stock": 0.09537140445586872
+      },
+      "timing": {}
+    },
+    "256:wide": {
+      "exact_fraction": 0.9767614462209302,
+      "paired_relative_l2": 0.0007183567239123311,
+      "relative_to_bf16": {
+        "packed": 0.09652542027678768,
+        "stock": 0.09652773081010214
+      },
+      "timing": {}
+    },
+    "32:normal": {
+      "exact_fraction": 0.6361736918604651,
+      "paired_relative_l2": 0.0033074502434514252,
+      "relative_to_bf16": {
+        "packed": 0.09732731141578238,
+        "stock": 0.09734038490575463
+      },
+      "timing": {}
+    },
+    "32:wide": {
+      "exact_fraction": 0.6440515988372093,
+      "paired_relative_l2": 0.003289484199693781,
+      "relative_to_bf16": {
+        "packed": 0.09635176852675574,
+        "stock": 0.09636413779832483
+      },
+      "timing": {}
+    },
+    "64:normal": {
+      "exact_fraction": 0.7011391715116279,
+      "paired_relative_l2": 0.002640199605446906,
+      "relative_to_bf16": {
+        "packed": 0.09617225524114262,
+        "stock": 0.09618367263009744
+      },
+      "timing": {}
+    },
+    "64:wide": {
+      "exact_fraction": 0.7071348110465117,
+      "paired_relative_l2": 0.00260382864910322,
+      "relative_to_bf16": {
+        "packed": 0.09581359863465788,
+        "stock": 0.0958298342025737
+      },
+      "timing": {}
+    }
+  },
+  "8:717": {
+    "128:normal": {
+      "exact_fraction": 0.9715043604651162,
+      "paired_relative_l2": 0.0009554192253590128,
+      "relative_to_bf16": {
+        "packed": 0.007845572782696243,
+        "stock": 0.007888412069213355
+      },
+      "timing": {}
+    },
+    "128:wide": {
+      "exact_fraction": 0.9725799418604651,
+      "paired_relative_l2": 0.0008727899393335448,
+      "relative_to_bf16": {
+        "packed": 0.007838352641362225,
+        "stock": 0.007873202036436124
+      },
+      "timing": {}
+    },
+    "16:normal": {
+      "exact_fraction": 0.6353052325581395,
+      "paired_relative_l2": 0.0033004833473636876,
+      "relative_to_bf16": {
+        "packed": 0.008306376112399552,
+        "stock": 0.008481699784503255
+      },
+      "timing": {}
+    },
+    "16:wide": {
+      "exact_fraction": 0.6381177325581395,
+      "paired_relative_l2": 0.0034535767591616336,
+      "relative_to_bf16": {
+        "packed": 0.008100400484487803,
+        "stock": 0.008304318128163428
+      },
+      "timing": {}
+    },
+    "1:normal": {
+      "exact_fraction": 1.0,
+      "paired_relative_l2": 0.0,
+      "relative_to_bf16": {
+        "packed": 0.0076964841247970225,
+        "stock": 0.0076964841247970225
+      },
+      "timing": {}
+    },
+    "1:wide": {
+      "exact_fraction": 1.0,
+      "paired_relative_l2": 0.0,
+      "relative_to_bf16": {
+        "packed": 0.0072313864977701274,
+        "stock": 0.0072313864977701274
+      },
+      "timing": {}
+    },
+    "256:normal": {
+      "exact_fraction": 0.9764316860465116,
+      "paired_relative_l2": 0.0007529052385120701,
+      "relative_to_bf16": {
+        "packed": 0.007789877700784042,
+        "stock": 0.007810470325657657
+      },
+      "timing": {}
+    },
+    "256:wide": {
+      "exact_fraction": 0.9766029251453489,
+      "paired_relative_l2": 0.0007225507051395346,
+      "relative_to_bf16": {
+        "packed": 0.00782004851274858,
+        "stock": 0.007839690503629622
+      },
+      "timing": {}
+    },
+    "32:normal": {
+      "exact_fraction": 0.6349963662790697,
+      "paired_relative_l2": 0.0033233858649321765,
+      "relative_to_bf16": {
+        "packed": 0.008163425233338396,
+        "stock": 0.008337996133458685
+      },
+      "timing": {}
+    },
+    "32:wide": {
+      "exact_fraction": 0.6414026162790698,
+      "paired_relative_l2": 0.003311492888309715,
+      "relative_to_bf16": {
+        "packed": 0.008129446024317331,
+        "stock": 0.008311450945734804
+      },
+      "timing": {}
+    },
+    "64:normal": {
+      "exact_fraction": 0.701046511627907,
+      "paired_relative_l2": 0.002637255003550996,
+      "relative_to_bf16": {
+        "packed": 0.007938054499664664,
+        "stock": 0.008138014674505182
+      },
+      "timing": {}
+    },
+    "64:wide": {
+      "exact_fraction": 0.7071584302325581,
+      "paired_relative_l2": 0.0026081774437446506,
+      "relative_to_bf16": {
+        "packed": 0.007903186978625115,
+        "stock": 0.008094032854757443
+      },
+      "timing": {}
+    }
+  },
+  "8:921": {
+    "128:normal": {
+      "exact_fraction": 0.9715997456395349,
+      "paired_relative_l2": 0.000956324965864671,
+      "relative_to_bf16": {
+        "packed": 0.007867446216149765,
+        "stock": 0.007909461871208253
+      },
+      "timing": {}
+    },
+    "128:wide": {
+      "exact_fraction": 0.9724545784883721,
+      "paired_relative_l2": 0.0008805474545400001,
+      "relative_to_bf16": {
+        "packed": 0.007849862083137414,
+        "stock": 0.00788516997619093
+      },
+      "timing": {}
+    },
+    "16:normal": {
+      "exact_fraction": 0.6369912790697675,
+      "paired_relative_l2": 0.003289790833073088,
+      "relative_to_bf16": {
+        "packed": 0.00823313457524969,
+        "stock": 0.008387948739951814
+      },
+      "timing": {}
+    },
+    "16:wide": {
+      "exact_fraction": 0.6454142441860465,
+      "paired_relative_l2": 0.0032078568885369205,
+      "relative_to_bf16": {
+        "packed": 0.008315301181755207,
+        "stock": 0.008488487679443704
+      },
+      "timing": {}
+    },
+    "1:normal": {
+      "exact_fraction": 1.0,
+      "paired_relative_l2": 0.0,
+      "relative_to_bf16": {
+        "packed": 0.0077357411229875125,
+        "stock": 0.0077357411229875125
+      },
+      "timing": {}
+    },
+    "1:wide": {
+      "exact_fraction": 1.0,
+      "paired_relative_l2": 0.0,
+      "relative_to_bf16": {
+        "packed": 0.007686687682897696,
+        "stock": 0.007686687682897696
+      },
+      "timing": {}
+    },
+    "256:normal": {
+      "exact_fraction": 0.9766297238372093,
+      "paired_relative_l2": 0.0007507834339612186,
+      "relative_to_bf16": {
+        "packed": 0.007756636253343119,
+        "stock": 0.0077777989170593415
+      },
+      "timing": {}
+    },
+    "256:wide": {
+      "exact_fraction": 0.9766901344476744,
+      "paired_relative_l2": 0.0007161849269554988,
+      "relative_to_bf16": {
+        "packed": 0.007820093676182348,
+        "stock": 0.007839395575541197
+      },
+      "timing": {}
+    },
+    "32:normal": {
+      "exact_fraction": 0.6360210755813953,
+      "paired_relative_l2": 0.0033222499392887477,
+      "relative_to_bf16": {
+        "packed": 0.008272844337658696,
+        "stock": 0.008438959679434203
+      },
+      "timing": {}
+    },
+    "32:wide": {
+      "exact_fraction": 0.6433357558139535,
+      "paired_relative_l2": 0.003308184699015447,
+      "relative_to_bf16": {
+        "packed": 0.008190376048159958,
+        "stock": 0.00836774297172504
+      },
+      "timing": {}
+    },
+    "64:normal": {
+      "exact_fraction": 0.7014861918604651,
+      "paired_relative_l2": 0.0026401543821737653,
+      "relative_to_bf16": {
+        "packed": 0.007971886719377822,
+        "stock": 0.00817240860794507
+      },
+      "timing": {}
+    },
+    "64:wide": {
+      "exact_fraction": 0.7074109738372093,
+      "paired_relative_l2": 0.00258776881782152,
+      "relative_to_bf16": {
+        "packed": 0.00789968380883901,
+        "stock": 0.00808273148162757
+      },
+      "timing": {}
+    }
+  }
+}

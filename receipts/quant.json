@@ -1,0 +1,838 @@
+{
+  "geometry": [
+    3072,
+    384,
+    24,
+    3072,
+    1024,
+    1024
+  ],
+  "group_size": 64,
+  "runs": {
+    "4:717": {
+      "128:normal": {
+        "exact_fraction": 0.9715434229651163,
+        "relative_to_bf16": {
+          "packed": 0.09556550059176587,
+          "stock": 0.0955696451819191
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.587958,
+            "p90_ms": 1.035041
+          },
+          "stock_quant": {
+            "median_ms": 0.691708,
+            "p90_ms": 1.209834
+          }
+        }
+      },
+      "128:wide": {
+        "exact_fraction": 0.9725336119186047,
+        "relative_to_bf16": {
+          "packed": 0.09577263232335019,
+          "stock": 0.09577513947885481
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.581041,
+            "p90_ms": 0.666083
+          },
+          "stock_quant": {
+            "median_ms": 0.64975,
+            "p90_ms": 0.73925
+          }
+        }
+      },
+      "16:normal": {
+        "exact_fraction": 0.634171511627907,
+        "relative_to_bf16": {
+          "packed": 0.0968801930743231,
+          "stock": 0.09690074013906932
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.275875,
+            "p90_ms": 0.4085
+          },
+          "stock_quant": {
+            "median_ms": 0.320042,
+            "p90_ms": 0.430875
+          }
+        }
+      },
+      "16:wide": {
+        "exact_fraction": 0.641235465116279,
+        "relative_to_bf16": {
+          "packed": 0.09523086372660743,
+          "stock": 0.09525072303436402
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.25425,
+            "p90_ms": 0.26925
+          },
+          "stock_quant": {
+            "median_ms": 0.272833,
+            "p90_ms": 0.287917
+          }
+        }
+      },
+      "1:normal": {
+        "exact_fraction": 1.0,
+        "relative_to_bf16": {
+          "packed": 0.09239037588738669,
+          "stock": 0.09239037588738669
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.177083,
+            "p90_ms": 0.515583
+          },
+          "stock_quant": {
+            "median_ms": 0.185667,
+            "p90_ms": 0.520583
+          }
+        }
+      },
+      "1:wide": {
+        "exact_fraction": 1.0,
+        "relative_to_bf16": {
+          "packed": 0.09309467580841206,
+          "stock": 0.09309467580841206
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.152,
+            "p90_ms": 0.16275
+          },
+          "stock_quant": {
+            "median_ms": 0.15775,
+            "p90_ms": 0.166833
+          }
+        }
+      },
+      "256:normal": {
+        "exact_fraction": 0.9762986010174418,
+        "relative_to_bf16": {
+          "packed": 0.09566791633464646,
+          "stock": 0.09566960688710292
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 1.03075,
+            "p90_ms": 1.317916
+          },
+          "stock_quant": {
+            "median_ms": 1.079958,
+            "p90_ms": 1.125792
+          }
+        }
+      },
+      "256:wide": {
+        "exact_fraction": 0.9765370639534884,
+        "relative_to_bf16": {
+          "packed": 0.09614719961721449,
+          "stock": 0.09614874375825486
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 1.034292,
+            "p90_ms": 1.12325
+          },
+          "stock_quant": {
+            "median_ms": 1.0965,
+            "p90_ms": 1.321166
+          }
+        }
+      },
+      "32:normal": {
+        "exact_fraction": 0.6363299418604651,
+        "relative_to_bf16": {
+          "packed": 0.09668624227379226,
+          "stock": 0.0967002577241713
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.281709,
+            "p90_ms": 0.293834
+          },
+          "stock_quant": {
+            "median_ms": 0.295542,
+            "p90_ms": 0.308708
+          }
+        }
+      },
+      "32:wide": {
+        "exact_fraction": 0.6408575581395349,
+        "relative_to_bf16": {
+          "packed": 0.09519301919936574,
+          "stock": 0.0952064495672192
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.280875,
+            "p90_ms": 0.293625
+          },
+          "stock_quant": {
+            "median_ms": 0.300375,
+            "p90_ms": 0.310042
+          }
+        }
+      },
+      "64:normal": {
+        "exact_fraction": 0.701437136627907,
+        "relative_to_bf16": {
+          "packed": 0.09581890335920061,
+          "stock": 0.09583232775785015
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.43625,
+            "p90_ms": 0.645125
+          },
+          "stock_quant": {
+            "median_ms": 0.48575,
+            "p90_ms": 0.744292
+          }
+        }
+      },
+      "64:wide": {
+        "exact_fraction": 0.7078815406976744,
+        "relative_to_bf16": {
+          "packed": 0.0961463439301222,
+          "stock": 0.09616478951979228
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.495583,
+            "p90_ms": 0.611042
+          },
+          "stock_quant": {
+            "median_ms": 0.552792,
+            "p90_ms": 0.736666
+          }
+        }
+      }
+    },
+    "4:921": {
+      "128:normal": {
+        "exact_fraction": 0.9715942950581395,
+        "relative_to_bf16": {
+          "packed": 0.09546984622703225,
+          "stock": 0.09547424869332743
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.576417,
+            "p90_ms": 0.649
+          },
+          "stock_quant": {
+            "median_ms": 0.657542,
+            "p90_ms": 0.729958
+          }
+        }
+      },
+      "128:wide": {
+        "exact_fraction": 0.9724373183139535,
+        "relative_to_bf16": {
+          "packed": 0.09577895102272681,
+          "stock": 0.0957826792831103
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.582583,
+            "p90_ms": 0.645667
+          },
+          "stock_quant": {
+            "median_ms": 0.660166,
+            "p90_ms": 0.750584
+          }
+        }
+      },
+      "16:normal": {
+        "exact_fraction": 0.6366787790697674,
+        "relative_to_bf16": {
+          "packed": 0.09597787184426286,
+          "stock": 0.0959913605574933
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.268208,
+            "p90_ms": 0.311334
+          },
+          "stock_quant": {
+            "median_ms": 0.284333,
+            "p90_ms": 0.292709
+          }
+        }
+      },
+      "16:wide": {
+        "exact_fraction": 0.6431976744186046,
+        "relative_to_bf16": {
+          "packed": 0.09697855969094975,
+          "stock": 0.09699018711662026
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.264042,
+            "p90_ms": 0.272
+          },
+          "stock_quant": {
+            "median_ms": 0.279417,
+            "p90_ms": 0.287
+          }
+        }
+      },
+      "1:normal": {
+        "exact_fraction": 1.0,
+        "relative_to_bf16": {
+          "packed": 0.10096382165450955,
+          "stock": 0.10096382165450955
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.155792,
+            "p90_ms": 0.162042
+          },
+          "stock_quant": {
+            "median_ms": 0.163958,
+            "p90_ms": 0.168834
+          }
+        }
+      },
+      "1:wide": {
+        "exact_fraction": 1.0,
+        "relative_to_bf16": {
+          "packed": 0.0979216647222827,
+          "stock": 0.0979216647222827
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.155209,
+            "p90_ms": 0.176917
+          },
+          "stock_quant": {
+            "median_ms": 0.162833,
+            "p90_ms": 0.170416
+          }
+        }
+      },
+      "256:normal": {
+        "exact_fraction": 0.9764884629360465,
+        "relative_to_bf16": {
+          "packed": 0.0953697664694826,
+          "stock": 0.09537140445586872
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 1.011375,
+            "p90_ms": 1.135417
+          },
+          "stock_quant": {
+            "median_ms": 1.069083,
+            "p90_ms": 1.158292
+          }
+        }
+      },
+      "256:wide": {
+        "exact_fraction": 0.9767614462209302,
+        "relative_to_bf16": {
+          "packed": 0.09652542027678768,
+          "stock": 0.09652773081010214
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.999042,
+            "p90_ms": 1.069458
+          },
+          "stock_quant": {
+            "median_ms": 1.085833,
+            "p90_ms": 1.202
+          }
+        }
+      },
+      "32:normal": {
+        "exact_fraction": 0.6361736918604651,
+        "relative_to_bf16": {
+          "packed": 0.09732731141578238,
+          "stock": 0.09734038490575463
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.257584,
+            "p90_ms": 0.272625
+          },
+          "stock_quant": {
+            "median_ms": 0.276958,
+            "p90_ms": 0.318958
+          }
+        }
+      },
+      "32:wide": {
+        "exact_fraction": 0.6440515988372093,
+        "relative_to_bf16": {
+          "packed": 0.09635176852675574,
+          "stock": 0.09636413779832483
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.255666,
+            "p90_ms": 0.268167
+          },
+          "stock_quant": {
+            "median_ms": 0.27425,
+            "p90_ms": 0.323291
+          }
+        }
+      },
+      "64:normal": {
+        "exact_fraction": 0.7011391715116279,
+        "relative_to_bf16": {
+          "packed": 0.09617225524114262,
+          "stock": 0.09618367263009744
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.355125,
+            "p90_ms": 0.371083
+          },
+          "stock_quant": {
+            "median_ms": 0.389959,
+            "p90_ms": 0.410375
+          }
+        }
+      },
+      "64:wide": {
+        "exact_fraction": 0.7071348110465117,
+        "relative_to_bf16": {
+          "packed": 0.09581359863465788,
+          "stock": 0.0958298342025737
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.384083,
+            "p90_ms": 0.47875
+          },
+          "stock_quant": {
+            "median_ms": 0.419625,
+            "p90_ms": 0.443542
+          }
+        }
+      }
+    },
+    "8:717": {
+      "128:normal": {
+        "exact_fraction": 0.9715043604651162,
+        "relative_to_bf16": {
+          "packed": 0.007845572782696243,
+          "stock": 0.007888412069213355
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.588,
+            "p90_ms": 0.638792
+          },
+          "stock_quant": {
+            "median_ms": 0.671083,
+            "p90_ms": 0.716208
+          }
+        }
+      },
+      "128:wide": {
+        "exact_fraction": 0.9725799418604651,
+        "relative_to_bf16": {
+          "packed": 0.007838352641362225,
+          "stock": 0.007873202036436124
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.564917,
+            "p90_ms": 0.710417
+          },
+          "stock_quant": {
+            "median_ms": 0.648125,
+            "p90_ms": 0.710208
+          }
+        }
+      },
+      "16:normal": {
+        "exact_fraction": 0.6353052325581395,
+        "relative_to_bf16": {
+          "packed": 0.008306376112399552,
+          "stock": 0.008481699784503255
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.320417,
+            "p90_ms": 0.349375
+          },
+          "stock_quant": {
+            "median_ms": 0.341583,
+            "p90_ms": 0.36325
+          }
+        }
+      },
+      "16:wide": {
+        "exact_fraction": 0.6381177325581395,
+        "relative_to_bf16": {
+          "packed": 0.008100400484487803,
+          "stock": 0.008304318128163428
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.284167,
+            "p90_ms": 0.314458
+          },
+          "stock_quant": {
+            "median_ms": 0.305792,
+            "p90_ms": 0.321667
+          }
+        }
+      },
+      "1:normal": {
+        "exact_fraction": 1.0,
+        "relative_to_bf16": {
+          "packed": 0.0076964841247970225,
+          "stock": 0.0076964841247970225
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.175792,
+            "p90_ms": 0.186666
+          },
+          "stock_quant": {
+            "median_ms": 0.176083,
+            "p90_ms": 0.189542
+          }
+        }
+      },
+      "1:wide": {
+        "exact_fraction": 1.0,
+        "relative_to_bf16": {
+          "packed": 0.0072313864977701274,
+          "stock": 0.0072313864977701274
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.171083,
+            "p90_ms": 0.187084
+          },
+          "stock_quant": {
+            "median_ms": 0.17075,
+            "p90_ms": 0.187416
+          }
+        }
+      },
+      "256:normal": {
+        "exact_fraction": 0.9764316860465116,
+        "relative_to_bf16": {
+          "packed": 0.007789877700784042,
+          "stock": 0.007810470325657657
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.967708,
+            "p90_ms": 1.158333
+          },
+          "stock_quant": {
+            "median_ms": 1.019917,
+            "p90_ms": 1.081167
+          }
+        }
+      },
+      "256:wide": {
+        "exact_fraction": 0.9766029251453489,
+        "relative_to_bf16": {
+          "packed": 0.00782004851274858,
+          "stock": 0.007839690503629622
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.967125,
+            "p90_ms": 1.055417
+          },
+          "stock_quant": {
+            "median_ms": 1.023709,
+            "p90_ms": 1.0925
+          }
+        }
+      },
+      "32:normal": {
+        "exact_fraction": 0.6349963662790697,
+        "relative_to_bf16": {
+          "packed": 0.008163425233338396,
+          "stock": 0.008337996133458685
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.296625,
+            "p90_ms": 0.306708
+          },
+          "stock_quant": {
+            "median_ms": 0.325792,
+            "p90_ms": 0.337917
+          }
+        }
+      },
+      "32:wide": {
+        "exact_fraction": 0.6414026162790698,
+        "relative_to_bf16": {
+          "packed": 0.008129446024317331,
+          "stock": 0.008311450945734804
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.297875,
+            "p90_ms": 0.320375
+          },
+          "stock_quant": {
+            "median_ms": 0.324791,
+            "p90_ms": 0.335208
+          }
+        }
+      },
+      "64:normal": {
+        "exact_fraction": 0.701046511627907,
+        "relative_to_bf16": {
+          "packed": 0.007938054499664664,
+          "stock": 0.008138014674505182
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.444458,
+            "p90_ms": 0.480417
+          },
+          "stock_quant": {
+            "median_ms": 0.503458,
+            "p90_ms": 0.517083
+          }
+        }
+      },
+      "64:wide": {
+        "exact_fraction": 0.7071584302325581,
+        "relative_to_bf16": {
+          "packed": 0.007903186978625115,
+          "stock": 0.008094032854757443
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.414458,
+            "p90_ms": 0.474208
+          },
+          "stock_quant": {
+            "median_ms": 0.468416,
+            "p90_ms": 0.618208
+          }
+        }
+      }
+    },
+    "8:921": {
+      "128:normal": {
+        "exact_fraction": 0.9715997456395349,
+        "relative_to_bf16": {
+          "packed": 0.007867446216149765,
+          "stock": 0.007909461871208253
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.562583,
+            "p90_ms": 0.619333
+          },
+          "stock_quant": {
+            "median_ms": 0.641625,
+            "p90_ms": 0.728292
+          }
+        }
+      },
+      "128:wide": {
+        "exact_fraction": 0.9724545784883721,
+        "relative_to_bf16": {
+          "packed": 0.007849862083137414,
+          "stock": 0.00788516997619093
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.585666,
+            "p90_ms": 0.651792
+          },
+          "stock_quant": {
+            "median_ms": 0.673291,
+            "p90_ms": 0.724208
+          }
+        }
+      },
+      "16:normal": {
+        "exact_fraction": 0.6369912790697675,
+        "relative_to_bf16": {
+          "packed": 0.00823313457524969,
+          "stock": 0.008387948739951814
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.266042,
+            "p90_ms": 0.289458
+          },
+          "stock_quant": {
+            "median_ms": 0.286291,
+            "p90_ms": 0.295459
+          }
+        }
+      },
+      "16:wide": {
+        "exact_fraction": 0.6454142441860465,
+        "relative_to_bf16": {
+          "packed": 0.008315301181755207,
+          "stock": 0.008488487679443704
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.262333,
+            "p90_ms": 0.287834
+          },
+          "stock_quant": {
+            "median_ms": 0.283959,
+            "p90_ms": 0.300625
+          }
+        }
+      },
+      "1:normal": {
+        "exact_fraction": 1.0,
+        "relative_to_bf16": {
+          "packed": 0.0077357411229875125,
+          "stock": 0.0077357411229875125
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.153375,
+            "p90_ms": 0.160625
+          },
+          "stock_quant": {
+            "median_ms": 0.157292,
+            "p90_ms": 0.16925
+          }
+        }
+      },
+      "1:wide": {
+        "exact_fraction": 1.0,
+        "relative_to_bf16": {
+          "packed": 0.007686687682897696,
+          "stock": 0.007686687682897696
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.142042,
+            "p90_ms": 0.146791
+          },
+          "stock_quant": {
+            "median_ms": 0.141834,
+            "p90_ms": 0.145125
+          }
+        }
+      },
+      "256:normal": {
+        "exact_fraction": 0.9766297238372093,
+        "relative_to_bf16": {
+          "packed": 0.007756636253343119,
+          "stock": 0.0077777989170593415
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.996875,
+            "p90_ms": 1.159584
+          },
+          "stock_quant": {
+            "median_ms": 1.052166,
+            "p90_ms": 1.087542
+          }
+        }
+      },
+      "256:wide": {
+        "exact_fraction": 0.9766901344476744,
+        "relative_to_bf16": {
+          "packed": 0.007820093676182348,
+          "stock": 0.007839395575541197
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.992375,
+            "p90_ms": 1.064875
+          },
+          "stock_quant": {
+            "median_ms": 1.044125,
+            "p90_ms": 1.120625
+          }
+        }
+      },
+      "32:normal": {
+        "exact_fraction": 0.6360210755813953,
+        "relative_to_bf16": {
+          "packed": 0.008272844337658696,
+          "stock": 0.008438959679434203
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.266291,
+            "p90_ms": 0.289625
+          },
+          "stock_quant": {
+            "median_ms": 0.2925,
+            "p90_ms": 0.302459
+          }
+        }
+      },
+      "32:wide": {
+        "exact_fraction": 0.6433357558139535,
+        "relative_to_bf16": {
+          "packed": 0.008190376048159958,
+          "stock": 0.00836774297172504
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.271792,
+            "p90_ms": 0.287334
+          },
+          "stock_quant": {
+            "median_ms": 0.296875,
+            "p90_ms": 0.305291
+          }
+        }
+      },
+      "64:normal": {
+        "exact_fraction": 0.7014861918604651,
+        "relative_to_bf16": {
+          "packed": 0.007971886719377822,
+          "stock": 0.00817240860794507
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.354791,
+            "p90_ms": 0.365833
+          },
+          "stock_quant": {
+            "median_ms": 0.402375,
+            "p90_ms": 0.436917
+          }
+        }
+      },
+      "64:wide": {
+        "exact_fraction": 0.7074109738372093,
+        "relative_to_bf16": {
+          "packed": 0.00789968380883901,
+          "stock": 0.00808273148162757
+        },
+        "timing": {
+          "packed_quant": {
+            "median_ms": 0.355,
+            "p90_ms": 0.37175
+          },
+          "stock_quant": {
+            "median_ms": 0.400916,
+            "p90_ms": 0.413334
+          }
+        }
+      }
+    }
+  },
+  "source_weight_bytes": 39628800
+}
